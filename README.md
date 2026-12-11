@@ -2,9 +2,9 @@
 
 简体中文 · [English](README.en.md)
 
-爻言是一门用白话中文编写的编程语言，使用中文关键字、标点和数字。工具链包含编译器、栈式字节码虚拟机，以及用爻言编写的自举编译器。
+[中文官网](https://yaoyan.tianchengchuangxing.com/zh/) · [English website](https://yaoyan.tianchengchuangxing.com/) · [GitHub Releases](https://github.com/2237915709ztq-cmyk/yaoyan/releases) · [下载 Windows x64 版](https://github.com/2237915709ztq-cmyk/yaoyan/releases/download/v0.1.0/yaoyan-0.1.0-windows-x86_64.zip) · [微信交流群](#微信交流群与反馈)
 
-[项目官网](https://yaoyan.tianchengchuangxing.com) · [GitHub Releases](https://github.com/2237915709ztq-cmyk/yaoyan/releases) · [下载 Windows x64 版](https://github.com/2237915709ztq-cmyk/yaoyan/releases/download/v0.1.0/yaoyan-0.1.0-windows-x86_64.zip)
+爻言是一门用白话中文编写的编程语言，使用中文关键字、标点和数字。工具链包含编译器、栈式字节码虚拟机，以及用爻言编写的自举编译器。
 
 ## 运行第一个程序
 
@@ -50,6 +50,14 @@ cargo run --release --locked -p vantheor-yaoc -- 自举 "lang/selfhost/compiler.
 ```
 
 [示例程序](lang/examples/)展示了函数调用、递归、循环、清单和文本处理。编译器和虚拟机在 [`crates/yaoyan`](crates/yaoyan/)，命令行工具在 [`crates/yaoc`](crates/yaoc/)。
+
+## 微信交流群与反馈
+
+爻言、Vantheor OS 和 Vane 共用 Vantheor OS 微信交流群。请在 2026 年 12 月 18 日前扫码加入。
+
+<img src="docs/community-wechat.png" alt="微信扫码加入 Vantheor OS 交流群" width="240">
+
+[反馈问题或建议](https://github.com/2237915709ztq-cmyk/yaoyan/issues/new/choose) · [参与贡献](CONTRIBUTING.md)
 
 ## 许可证
 

@@ -2,9 +2,9 @@
 
 [简体中文](README.md) · English
 
-Yaoyan is a programming language written in Chinese prose, with Chinese keywords, punctuation, and numerals. It includes a compiler, a stack-based bytecode virtual machine, and a self-hosting compiler written in Yaoyan.
+[Official website](https://yaoyan.tianchengchuangxing.com/) · [中文官网](https://yaoyan.tianchengchuangxing.com/zh/) · [GitHub Releases](https://github.com/2237915709ztq-cmyk/yaoyan/releases) · [Download for Windows x64](https://github.com/2237915709ztq-cmyk/yaoyan/releases/download/v0.1.0/yaoyan-0.1.0-windows-x86_64.zip) · [WeChat group](#wechat-group-and-project-feedback)
 
-[Project website](https://yaoyan.tianchengchuangxing.com) · [GitHub Releases](https://github.com/2237915709ztq-cmyk/yaoyan/releases) · [Download for Windows x64](https://github.com/2237915709ztq-cmyk/yaoyan/releases/download/v0.1.0/yaoyan-0.1.0-windows-x86_64.zip)
+Yaoyan is a programming language written in Chinese prose, with Chinese keywords, punctuation, and numerals. It includes a compiler, a stack-based bytecode virtual machine, and a self-hosting compiler written in Yaoyan.
 
 ## Run your first program
 
@@ -50,6 +50,14 @@ cargo run --release --locked -p vantheor-yaoc -- 自举 "lang/selfhost/compiler.
 ```
 
 The [examples](lang/examples/) cover function calls, recursion, loops, lists, and text processing. The compiler and virtual machine live in [`crates/yaoyan`](crates/yaoyan/). The CLI lives in [`crates/yaoc`](crates/yaoc/).
+
+## WeChat group and project feedback
+
+Yaoyan, Vantheor OS, and Vane share the Vantheor OS WeChat group. Scan before December 18, 2026, to join.
+
+<img src="docs/community-wechat.png" alt="Scan with WeChat to join the Vantheor OS group" width="240">
+
+[Report an issue or suggest a feature](https://github.com/2237915709ztq-cmyk/yaoyan/issues/new/choose) · [Contributing guide](CONTRIBUTING.md)
 
 ## License
 
